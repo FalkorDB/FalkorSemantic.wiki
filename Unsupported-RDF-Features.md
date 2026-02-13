@@ -1,9 +1,6 @@
 
  # Explicitly Rejected (with error messages in code)
 
-what is wrong with this table?
-
-
 | Feature                                      | Status                                     | Location          |
 |----------------------------------------------|-------------------------------------------|------------------|
 | RDF-star / RDF 1.2 Quoted Triples           | "RDF-star quoted triples not supported"   | Turtle parser    |
